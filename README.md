@@ -2,31 +2,36 @@
 
 # Sandeep Sharma
 
-**AI Engineer &nbsp; · &nbsp; Founder, Innovative AI Solution**
+**AI Engineer &nbsp; / &nbsp; Founder at [Innovative AI Solution](https://innovativeais.com)**
 
-[Email me](mailto:info@innovativeais.com) &nbsp; / &nbsp; [Browse my repositories](https://github.com/sandy9122?tab=repositories)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/sandeep-kumar-00b2803bb/)
+[![Company website](https://img.shields.io/badge/Company%20website-10243A?style=for-the-badge)](https://innovativeais.com)
+[![Email](https://img.shields.io/badge/Email%20me-087F73?style=for-the-badge)](mailto:info@innovativeais.com)
 
 </div>
 
 ---
 
-I build AI tools for the repetitive parts of running a business, from reading documents to scheduling content. At **Innovative AI Solution**, I focus on where a model fits into a team's daily work and which decisions need a human review.
+I build software that reads documents and automates repetitive work. When I design an AI workflow, I start with one question: **Which decisions should stay with a person?**
 
-## Featured build
+## Featured project &nbsp; · &nbsp; [Daily LinkedIn automation ↗](https://github.com/sandy9122/linkedin-daily-post)
 
-### [Daily LinkedIn automation ↗](https://github.com/sandy9122/linkedin-daily-post)
+A scheduled publishing workflow built with Python and Gemini.
 
-How do you turn a writing task into a scheduled workflow? This Python project pairs Gemini with GitHub Actions to generate and publish a daily LinkedIn post.
+| 01 &nbsp; Schedule | 02 &nbsp; Write | 03 &nbsp; Publish |
+| :--- | :--- | :--- |
+| GitHub Actions starts the daily run. | Gemini drafts the post. | Python sends it to LinkedIn. |
 
-**GitHub Actions** schedules the run &nbsp; → &nbsp; **Gemini** drafts the post &nbsp; → &nbsp; **Python** handles publishing
+## Engineering notebook
 
-## Engineering notes
+**[GPU setup for deep learning ↗](https://github.com/sandy9122/GPU-Setup)**  
+Check version compatibility, set up local GPU acceleration and troubleshoot common errors.
 
-| Resource | What you'll find |
-| :--- | :--- |
-| [GPU setup for deep learning](https://github.com/sandy9122/GPU-Setup) | Local setup commands, compatible versions and troubleshooting tips for GPU acceleration. |
-| [SQL from the ground up](https://github.com/sandy9122/Database_SQL) | A path from filtering rows to joins, subqueries, indexes and transactions. |
+**[SQL from the ground up ↗](https://github.com/sandy9122/Database_SQL)**  
+Start with simple queries and work through joins, indexes and transactions.
 
-## Work with me
+---
 
-Have a document or workflow you want to automate? [Tell me what comes in, what should come out, and where your team gets stuck.](mailto:info@innovativeais.com)
+### What would you like to automate?
+
+[Send me a short description](mailto:info@innovativeais.com) of the task, the input and the result you need. A sample with sensitive details removed is especially helpful.
